@@ -7,6 +7,8 @@ I use block-sparse attention to work through a real systems question: **how do w
 [![CPU acceptance](https://github.com/yza-thu-eiri/msa-systems-lab/actions/workflows/reference-tests.yml/badge.svg)](https://github.com/yza-thu-eiri/msa-systems-lab/actions/workflows/reference-tests.yml)
 [Latest verified CI: 187 passed, 1 CUDA-only skipped](https://github.com/yza-thu-eiri/msa-systems-lab/actions/runs/41000797337)
 
+> **Curated snapshot:** This repository presents the early reference, training and diagnostic investigations from the ongoing [MSA Lab](https://github.com/yza-thu-eiri/msa-lab) project. It is not a second independent project or a complete mirror of the research workspace. New results will be added selectively when ready for release.
+
 ## What this project demonstrates
 
 | Engineering capability | Concrete evidence |
@@ -49,7 +51,7 @@ The [CI workflow](.github/workflows/reference-tests.yml) also runs synthetic Tin
 - **Historical, not independently replayed from this checkout:** A4000 profiler/timing numbers and C06/C07 held-out experiments. Four [original Router diagnostic figures](docs/case-studies/02-routing-error-and-task-impact.md) are byte-identical copies from the private experiment review; source hashes and missing inputs are documented in the [evidence guide](docs/p2-experiment-evidence.md).
 - **Not yet established:** an optimized sparse GPU kernel, production-speed benchmarks, long-context/deep-model reliability, or distributed scaling.
 
-**Next engineering step:** implement a GPU-friendly sparse execution path and verify output/LSE/backward parity against these references before claiming acceleration.
+**At the end of this snapshot:** the next engineering step was to investigate GPU-friendly sparse execution against these references. This statement describes the historical snapshot, not the current status of the separate research workspace.
 
 [Operator support contract](docs/reference/causal-support.md) · [Routing semantics](docs/routing.md) · [Evidence standards](docs/PUBLICATION.md)
 
