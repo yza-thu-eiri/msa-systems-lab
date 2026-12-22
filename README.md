@@ -1,5 +1,7 @@
 # MSA Systems Lab
 
+**Related project · 2026-12-22** — [MSA2 on Ampere](https://github.com/yza-thu-eiri/MSA2_Ampere) tracks new SM86 kernel work. This repository remains a curated collection of earlier correctness, routing and training studies. Additions here should reproduce a self-contained case with its original operator, inputs and evidence. MSA2 code and performance results stay in the new repository.
+
 **Sparse-attention systems engineering: correctness → training → GPU performance diagnosis.**
 
 I use block-sparse attention to work through a real systems question: **how do we turn an algorithm that does less mathematical work into a correct, trainable, and eventually faster implementation?** This repository contains the PyTorch reference implementation, training system, controlled investigations, and public tests.
